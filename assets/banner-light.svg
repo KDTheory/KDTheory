@@ -4,15 +4,20 @@
 .bg{fill:var(--bg)} .name{font:700 76px var(--sans);fill:var(--ink);letter-spacing:-1.5px}
 .tag{font:400 27px var(--sans);fill:var(--muted)} .code{font:500 19px var(--mono);fill:var(--muted)}
 .accent{fill:var(--seal)} .rule{stroke:var(--line);stroke-width:1.5}
-.reveal{opacity:1}
+.reveal{opacity:1} .term-anim{display:none} .bgfill{fill:var(--bg)}
 @media (prefers-reduced-motion: no-preference){
  .seal{animation:press .7s cubic-bezier(.2,.9,.3,1.2)}
  .reveal{animation:rise .8s ease-out} .r2{animation-delay:.25s} .r3{animation-delay:.5s}
- .caret{animation:blink 1s steps(1) 1.2s 4}
+ .term-static{display:none} .term-anim{display:inline}
+ .cmd{opacity:0;animation:slot 16s infinite}
+ .cover{animation:type 16s infinite}
+ .cur{animation:blink .9s steps(1) infinite}
 }
 @keyframes press{from{transform:scale(1.06) rotate(-4deg)}to{transform:none}}
 @keyframes rise{from{transform:translateY(8px)}to{transform:none}}
 @keyframes blink{50%{fill-opacity:0}}
+@keyframes slot{0%,23%{opacity:1}25%,100%{opacity:0}}
+@keyframes type{0%{transform:none}9%,100%{transform:translateX(var(--d))}}
 </style>
 <rect class="bg" width="1280" height="360" rx="20"/>
 <defs><clipPath id="disc"><circle cx="208" cy="180" r="112"/></clipPath></defs>
@@ -20,5 +25,15 @@
 <line class="rule" x1="380" y1="84" x2="380" y2="276"/>
 <g class="reveal"><text class="name" x="428" y="160">KDTheory</text></g>
 <g class="reveal r2"><text class="tag" x="430" y="212">Homelab tinkerer. Automation addict. Endlessly curious.</text></g>
-<g class="reveal r3"><text class="code" x="430" y="262"><tspan class="accent">$</tspan> terraform apply, then argo cd does the rest <tspan class="caret accent">█</tspan></text></g>
+<g class="reveal r3"><g class="term-static"><text class="code" x="430" y="262"><tspan class="accent">$</tspan> terraform apply, then argo cd does the rest <tspan class="caret accent">█</tspan></text></g>
+<g class="term-anim">
+<g class="cmd" style="animation-delay:0s"><text class="code" x="430" y="262"><tspan class="accent">$</tspan> terraform apply</text>
+<g class="cover" style="--d:174.0px;animation-timing-function:steps(15);animation-delay:0s"><rect class="bgfill" x="453" y="238" width="760" height="34"/><rect class="cur accent" x="455" y="245" width="11" height="21"/></g></g>
+<g class="cmd" style="animation-delay:4s"><text class="code" x="430" y="262"><tspan class="accent">$</tspan> ansible-playbook site.yml</text>
+<g class="cover" style="--d:290.0px;animation-timing-function:steps(25);animation-delay:4s"><rect class="bgfill" x="453" y="238" width="760" height="34"/><rect class="cur accent" x="455" y="245" width="11" height="21"/></g></g>
+<g class="cmd" style="animation-delay:8s"><text class="code" x="430" y="262"><tspan class="accent">$</tspan> git push origin main</text>
+<g class="cover" style="--d:232.0px;animation-timing-function:steps(20);animation-delay:8s"><rect class="bgfill" x="453" y="238" width="760" height="34"/><rect class="cur accent" x="455" y="245" width="11" height="21"/></g></g>
+<g class="cmd" style="animation-delay:12s"><text class="code" x="430" y="262"><tspan class="accent">$</tspan> kubectl get nodes</text>
+<g class="cover" style="--d:197.2px;animation-timing-function:steps(17);animation-delay:12s"><rect class="bgfill" x="453" y="238" width="760" height="34"/><rect class="cur accent" x="455" y="245" width="11" height="21"/></g></g>
+</g></g>
 </svg>
