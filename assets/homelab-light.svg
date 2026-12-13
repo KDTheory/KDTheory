@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="728" viewBox="0 0 1280 728" role="img" aria-labelledby="t d">
+<title id="t">The homelab, as a rack</title><desc id="d">Proxmox: the metal. k3s: the cluster. Longhorn: replicated volumes. Terraform: network, DNS, storage and VMs. Ansible: configures the machines. Argo CD: deploys whatever git says. GitLab + Renovate: code, CI and updates, self-hosted. Splunk + Uptime Kuma: eyes on everything.</desc>
+<style>:root{--bg:#f6f1e7;--ink:#1b1f27;--muted:#5b616c;--line:#ddd4c4;--unit:#fbf8f2;--seal:#c63c25;--led-off:#d9d0bf;--sans:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;--mono:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
+.bg{fill:var(--bg)} .rail{fill:none;stroke:var(--line);stroke-width:2}
+.unit{fill:var(--unit);stroke:var(--line);stroke-width:1.5} .screw{fill:var(--line)} .vent{fill:var(--line)}
+.uname{font:600 27px var(--sans);fill:var(--ink)} .urole{font:400 25px var(--sans);fill:var(--muted)}
+.cap{font:500 20px var(--mono);fill:var(--muted)}
+.led{fill:var(--seal)}
+@media (prefers-reduced-motion: no-preference){ .led{animation:boot .6s ease-out 2} }
+@keyframes boot{0%,100%{fill:var(--seal)}40%,70%{fill:var(--led-off)}}
+</style>
+<rect class="bg" width="1280" height="728" rx="20"/>
+<rect class="rail" x="34" y="38" width="1212" height="634" rx="10"/>
+<text class="cap" x="34" y="712">all of it lives in git, changes go through merge requests</text>
+<g>
+<rect class="unit" x="48" y="56" width="1184" height="64" rx="6"/>
+<circle class="screw" cx="66" cy="88" r="4"/><circle class="screw" cx="1214" cy="88" r="4"/>
+<text class="uname" x="96" y="96">Splunk + Uptime Kuma</text>
+<text class="urole" x="478" y="96">eyes on everything</text>
+<rect class="vent" x="1082" y="76" width="12" height="24" rx="2"/><rect class="vent" x="1104" y="76" width="12" height="24" rx="2"/><rect class="vent" x="1126" y="76" width="12" height="24" rx="2"/>
+<circle class="led" style="animation-delay:1.26s" cx="1176" cy="88" r="7"/>
+</g><g>
+<rect class="unit" x="48" y="132" width="1184" height="64" rx="6"/>
+<circle class="screw" cx="66" cy="164" r="4"/><circle class="screw" cx="1214" cy="164" r="4"/>
+<text class="uname" x="96" y="172">GitLab + Renovate</text>
+<text class="urole" x="478" y="172">code, CI and updates, self-hosted</text>
+<rect class="vent" x="1082" y="152" width="12" height="24" rx="2"/><rect class="vent" x="1104" y="152" width="12" height="24" rx="2"/><rect class="vent" x="1126" y="152" width="12" height="24" rx="2"/>
+<circle class="led" style="animation-delay:1.08s" cx="1176" cy="164" r="7"/>
+</g><g>
+<rect class="unit" x="48" y="208" width="1184" height="64" rx="6"/>
+<circle class="screw" cx="66" cy="240" r="4"/><circle class="screw" cx="1214" cy="240" r="4"/>
+<text class="uname" x="96" y="248">Argo CD</text>
+<text class="urole" x="478" y="248">deploys whatever git says</text>
+<rect class="vent" x="1082" y="228" width="12" height="24" rx="2"/><rect class="vent" x="1104" y="228" width="12" height="24" rx="2"/><rect class="vent" x="1126" y="228" width="12" height="24" rx="2"/>
+<circle class="led" style="animation-delay:0.90s" cx="1176" cy="240" r="7"/>
+</g><g>
+<rect class="unit" x="48" y="284" width="1184" height="64" rx="6"/>
+<circle class="screw" cx="66" cy="316" r="4"/><circle class="screw" cx="1214" cy="316" r="4"/>
+<text class="uname" x="96" y="324">Ansible</text>
+<text class="urole" x="478" y="324">configures the machines</text>
+<rect class="vent" x="1082" y="304" width="12" height="24" rx="2"/><rect class="vent" x="1104" y="304" width="12" height="24" rx="2"/><rect class="vent" x="1126" y="304" width="12" height="24" rx="2"/>
+<circle class="led" style="animation-delay:0.72s" cx="1176" cy="316" r="7"/>
+</g><g>
+<rect class="unit" x="48" y="360" width="1184" height="64" rx="6"/>
+<circle class="screw" cx="66" cy="392" r="4"/><circle class="screw" cx="1214" cy="392" r="4"/>
+<text class="uname" x="96" y="400">Terraform</text>
+<text class="urole" x="478" y="400">network, DNS, storage and VMs</text>
+<rect class="vent" x="1082" y="380" width="12" height="24" rx="2"/><rect class="vent" x="1104" y="380" width="12" height="24" rx="2"/><rect class="vent" x="1126" y="380" width="12" height="24" rx="2"/>
+<circle class="led" style="animation-delay:0.54s" cx="1176" cy="392" r="7"/>
+</g><g>
+<rect class="unit" x="48" y="436" width="1184" height="64" rx="6"/>
+<circle class="screw" cx="66" cy="468" r="4"/><circle class="screw" cx="1214" cy="468" r="4"/>
+<text class="uname" x="96" y="476">Longhorn</text>
+<text class="urole" x="478" y="476">replicated volumes</text>
+<rect class="vent" x="1082" y="456" width="12" height="24" rx="2"/><rect class="vent" x="1104" y="456" width="12" height="24" rx="2"/><rect class="vent" x="1126" y="456" width="12" height="24" rx="2"/>
+<circle class="led" style="animation-delay:0.36s" cx="1176" cy="468" r="7"/>
+</g><g>
+<rect class="unit" x="48" y="512" width="1184" height="64" rx="6"/>
+<circle class="screw" cx="66" cy="544" r="4"/><circle class="screw" cx="1214" cy="544" r="4"/>
+<text class="uname" x="96" y="552">k3s</text>
+<text class="urole" x="478" y="552">the cluster</text>
+<rect class="vent" x="1082" y="532" width="12" height="24" rx="2"/><rect class="vent" x="1104" y="532" width="12" height="24" rx="2"/><rect class="vent" x="1126" y="532" width="12" height="24" rx="2"/>
+<circle class="led" style="animation-delay:0.18s" cx="1176" cy="544" r="7"/>
+</g><g>
+<rect class="unit" x="48" y="588" width="1184" height="64" rx="6"/>
+<circle class="screw" cx="66" cy="620" r="4"/><circle class="screw" cx="1214" cy="620" r="4"/>
+<text class="uname" x="96" y="628">Proxmox</text>
+<text class="urole" x="478" y="628">the metal</text>
+<rect class="vent" x="1082" y="608" width="12" height="24" rx="2"/><rect class="vent" x="1104" y="608" width="12" height="24" rx="2"/><rect class="vent" x="1126" y="608" width="12" height="24" rx="2"/>
+<circle class="led" style="animation-delay:0.00s" cx="1176" cy="620" r="7"/>
+</g>
+</svg>
