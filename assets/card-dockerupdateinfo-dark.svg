@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="260" viewBox="0 0 640 260" role="img" aria-labelledby="t d">
+<title id="t">DockerUpdateInfo</title><desc id="d">Tells you which running containers have a newer image. Python. Public.</desc>
+<style>:root{--bg:#10141b;--ink:#ece6da;--muted:#9aa2ae;--line:#272d37;--seal:#e0503a;--sans:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;--mono:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
+.bg{fill:var(--bg);stroke:var(--line);stroke-width:2} .bar{fill:var(--seal)}
+.name{font:700 42px var(--sans);fill:var(--ink);letter-spacing:-.5px} .desc{font:400 27px var(--sans);fill:var(--muted)}
+.meta{font:500 20px var(--mono);fill:var(--muted)} .state{font:600 20px var(--sans);fill:var(--seal)}
+.ring{fill:none;stroke:var(--seal);stroke-width:2}
+</style>
+<rect class="bg" x="1" y="1" width="638" height="258" rx="18"/>
+<rect class="bar" x="1" y="40" width="5" height="64" rx="2"/>
+<text class="name" x="40" y="90">DockerUpdateInfo</text>
+<text class="desc" x="40" y="144">Tells you which running containers</text>
+<text class="desc" x="40" y="180">have a newer image.</text>
+<text class="meta" x="40" y="222">Python</text>
+<rect class="ring" x="508" y="198" width="92" height="36" rx="18"/>
+<text class="state" x="554" y="222" text-anchor="middle">Public</text>
+</svg>
